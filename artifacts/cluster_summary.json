@@ -1,0 +1,280 @@
+{
+  "seed": 42,
+  "candidate_k_evaluation": [
+    {
+      "k": 6,
+      "silhouette_cosine": 0.0976,
+      "min_cluster_size": 68,
+      "max_cluster_size": 370,
+      "eligible_min_15": true
+    },
+    {
+      "k": 8,
+      "silhouette_cosine": 0.1123,
+      "min_cluster_size": 75,
+      "max_cluster_size": 202,
+      "eligible_min_15": true
+    },
+    {
+      "k": 10,
+      "silhouette_cosine": 0.1246,
+      "min_cluster_size": 45,
+      "max_cluster_size": 200,
+      "eligible_min_15": true
+    },
+    {
+      "k": 12,
+      "silhouette_cosine": 0.12,
+      "min_cluster_size": 63,
+      "max_cluster_size": 127,
+      "eligible_min_15": true
+    },
+    {
+      "k": 15,
+      "silhouette_cosine": 0.1241,
+      "min_cluster_size": 44,
+      "max_cluster_size": 112,
+      "eligible_min_15": true
+    }
+  ],
+  "selected_k": 10,
+  "selected_silhouette_cosine": 0.1246,
+  "min_cluster_size_constraint": 15,
+  "saturation_tier_cutoffs": {
+    "p33_doc_count": 95.99,
+    "p67_doc_count": 133.0
+  },
+  "boilerplate_stopwords_filtered": [
+    "algoritma",
+    "analisis",
+    "aplikasi",
+    "berbasis",
+    "data",
+    "hasil",
+    "informasi",
+    "kasus",
+    "mahasiswa",
+    "menggunakan",
+    "metode",
+    "model",
+    "nilai",
+    "penelitian",
+    "proses",
+    "sistem",
+    "studi",
+    "tingkat",
+    "uji"
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "doc_count": 45,
+      "share_pct": 3.96,
+      "saturation_tier": "Low",
+      "keywords": [
+        "game",
+        "permainan",
+        "npc",
+        "pemain",
+        "karakter",
+        "bermain",
+        "level",
+        "jalur"
+      ],
+      "sample_titles": [
+        "Implementasi Markov Model pada perubahan state NPC dalam game RPG \"The Dungeon\"",
+        "Rekomendasi Game Terbaik Berdasarkan Usia di Aplikasi Playstore Menggunakan Metode ARAS",
+        "Implementasi Algoritma Jump Point Search dalam Pencarian Rute Tercepat pada Game Petualangan Si Kuki"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "doc_count": 96,
+      "share_pct": 8.45,
+      "saturation_tier": "Medium",
+      "keywords": [
+        "pakar",
+        "penyakit",
+        "diagnosa",
+        "gejala",
+        "shafer",
+        "kulit",
+        "factor",
+        "dempster"
+      ],
+      "sample_titles": [
+        "Perbandingan metode Dempster Shafer dan Naïve Bayes pada Sistem Pakar Identifikasi jenis kulit wajah",
+        "Perbandingan metode Dempster Shafer dan Certainty Factor pada Sistem Pakar Diagnosis dini Penyakit Stroke",
+        "Sistem pakar identifikasi tumbuhkembang anak usia dini menggunakan metode Naïve Bayes Classifier"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "doc_count": 68,
+      "share_pct": 5.99,
+      "saturation_tier": "Low",
+      "keywords": [
+        "clustering",
+        "means",
+        "cluster",
+        "pengelompokan",
+        "centroid",
+        "medoids",
+        "dbi",
+        "asosiasi"
+      ],
+      "sample_titles": [
+        "Analisis pengelompokan data perilaku Cyclic Voltammetry pada Superkapasitor berbasis Graphene Oksida Menggunakan Algorithman K- Means",
+        "Penerapan metode K-Meanns dan SAW dalam menentukan penerima bantuan pangan non-tunai (BPNT)",
+        "Sistem rekomendasi paket Channel TV Menggunakan Item-Based Clustering Hybrid Method"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "doc_count": 200,
+      "share_pct": 17.61,
+      "saturation_tier": "High",
+      "keywords": [
+        "citra",
+        "gambar",
+        "wajah",
+        "pengenalan",
+        "cnn",
+        "akurasi",
+        "convolutional",
+        "neural"
+      ],
+      "sample_titles": [
+        "Pengenalan Angka tulisan tangan yang berorientasi menggunakan metode CNN",
+        "Klasifikasi kematangan buah kelapa sawit menggunakan metode Support Vector Machine (SVM)",
+        "Implementasi model EUM pada Facenet untuk pengenalan wajah bermasker"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "doc_count": 70,
+      "share_pct": 6.16,
+      "saturation_tier": "Low",
+      "keywords": [
+        "pesan",
+        "enkripsi",
+        "rsa",
+        "keamanan",
+        "file",
+        "kriptografi",
+        "aes",
+        "rata"
+      ],
+      "sample_titles": [
+        "Secure chatting menggunakan Algortima AES dan Blackchain berbasis Mobile",
+        "Penggabungan Algoritma OTP dan RSA untuk pengamanan file text pada Platfrom Android",
+        "Pengamanan file teks pada Aplikasi MEMO menggunakan Vigenere Cipher dan RSA Berbasis Android"
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "doc_count": 135,
+      "share_pct": 11.88,
+      "saturation_tier": "High",
+      "keywords": [
+        "keputusan",
+        "kriteria",
+        "pendukung",
+        "pemilihan",
+        "ahp",
+        "topsis",
+        "siswa",
+        "rekomendasi"
+      ],
+      "sample_titles": [
+        "Sistem pendukung keputusan pemilihan Produc Whey Protein (SUSU GYM )Terbaik dengan menggunakan metode Smarter untuk menunjang nutrisi tubuh bagi GYM Pemula",
+        "Komparasi metode moora dan waspas dalam rekomendasi penetapan program MIPA dan IPS Pada Siswa SMA Sekolah Penggerak",
+        "Sistem pemilihan pemain futsal terbaik menggunakan metode AHP dan TOPSIS"
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "doc_count": 150,
+      "share_pct": 13.2,
+      "saturation_tier": "High",
+      "keywords": [
+        "bahasa",
+        "teks",
+        "indonesia",
+        "berita",
+        "kalimat",
+        "dokumen",
+        "kemiripan",
+        "chatbot"
+      ],
+      "sample_titles": [
+        "Peringkasan teks Bahasa Indonesia pada cerpen menggunakan metode Latent Semantic Analysis (LSA)",
+        "Pemetaan basis data ke dalam format JSON untuk Grafik Dashboard Camp Sholawat",
+        "Pengembangan chatbot telegram untuk setoran sholawat menggunakan Patten Matching"
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "doc_count": 133,
+      "share_pct": 11.71,
+      "saturation_tier": "Medium",
+      "keywords": [
+        "klasifikasi",
+        "akurasi",
+        "bayes",
+        "nearest",
+        "neighbor",
+        "rata",
+        "penyakit",
+        "random"
+      ],
+      "sample_titles": [
+        "Klasifikasi kecenderungan Tingkat Depresi Mahasiswa menggunakan Learning Vector Quantization 3",
+        "Penggunaan metode fuzzy C-Means dan Learning Vector Quantization dalam Mendeteksi dini Penyakit kanker serviks",
+        "Penerapan metode Backpropagation dan Algoritma Bee Colony pada prediksi penyakit Diabetes Melitus"
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "doc_count": 124,
+      "share_pct": 10.92,
+      "saturation_tier": "Medium",
+      "keywords": [
+        "sentimen",
+        "komentar",
+        "lstm",
+        "svm",
+        "fitur",
+        "twitter",
+        "klasifikasi",
+        "akurasi"
+      ],
+      "sample_titles": [
+        "Analisis sentimen komentar vaksinasi covid -19 di Instagram menggunakan Deep Learning XLNET",
+        "Penerapan support vector machine pada metode collaborative filtering untuk rekomendasi anime",
+        "Identifikasi Pelecehan Seksual Pada Instagram Dengan Metode Support Vector Machine"
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "doc_count": 115,
+      "share_pct": 10.12,
+      "saturation_tier": "Medium",
+      "keywords": [
+        "fuzzy",
+        "prediksi",
+        "series",
+        "time",
+        "harga",
+        "peramalan",
+        "mape",
+        "memprediksi"
+      ],
+      "sample_titles": [
+        "Perbandingan fuzzy Inference System metode MAMDANI dan Tsukamoro untuk memprediksi banjir di Provinsi Sumatera Selatan",
+        "Optimasi Nilai Kinerja Radial Basis Function menggunakan Algoritma Particle Swarm Optimization",
+        "Prediksi jumlah penduduk di Sumatra Selatan menggunakan Algoritma Fuzzy time series dan Particle Swarm Optimization"
+      ]
+    }
+  ]
+}

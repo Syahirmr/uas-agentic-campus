@@ -1,0 +1,138 @@
+{
+  "seed": 42,
+  "total_corpus_rows": 1136,
+  "trained_rows_ground_truth": 200,
+  "unlabeled_rows_excluded": 936,
+  "cv_folds": 5,
+  "chosen_text_mode": "light_clean_natural",
+  "use_stemming": false,
+  "selection_rule": "Pick (A) if Macro-F1(A) >= Macro-F1(B) - 0.02",
+  "selection_reason": "Candidate A (light_clean_natural) Macro-F1=0.8528 is within 0.02 of Candidate B (teks_bersih) Macro-F1=0.8570 (diff=+0.0042); chosen to eliminate train-serve skew and stemming overhead.",
+  "pipeline_steps": [
+    "TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)",
+    "CalibratedClassifierCV(LinearSVC(class_weight='balanced', random_state=42), cv=5, method='sigmoid')"
+  ],
+  "class_labels": {
+    "1": "Sistem Cerdas, SPK, & Data Mining Terapan",
+    "2": "Keamanan Informasi, Kriptografi, & Jaringan Mobile",
+    "3": "Pemrosesan Bahasa Alami (NLP) & Text Mining",
+    "4": "Computer Vision, Grafika Citra, & Sistem Informasi"
+  },
+  "chosen_metrics": {
+    "cv_accuracy_mean": 0.875,
+    "cv_accuracy_std": 0.0447,
+    "cv_macro_f1_mean": 0.8528,
+    "cv_macro_f1_std": 0.0686,
+    "oof_accuracy": 0.875,
+    "oof_macro_f1": 0.8579,
+    "per_class": {
+      "1": {
+        "domain": "Sistem Cerdas, SPK, & Data Mining Terapan",
+        "precision": 0.8468,
+        "recall": 0.9691,
+        "f1": 0.9038,
+        "support": 97
+      },
+      "2": {
+        "domain": "Keamanan Informasi, Kriptografi, & Jaringan Mobile",
+        "precision": 0.9167,
+        "recall": 0.7857,
+        "f1": 0.8462,
+        "support": 14
+      },
+      "3": {
+        "domain": "Pemrosesan Bahasa Alami (NLP) & Text Mining",
+        "precision": 0.907,
+        "recall": 0.8478,
+        "f1": 0.8764,
+        "support": 46
+      },
+      "4": {
+        "domain": "Computer Vision, Grafika Citra, & Sistem Informasi",
+        "precision": 0.9118,
+        "recall": 0.7209,
+        "f1": 0.8052,
+        "support": 43
+      }
+    }
+  },
+  "comparison": {
+    "A_light_clean_natural": {
+      "cv_accuracy_mean": 0.875,
+      "cv_accuracy_std": 0.0447,
+      "cv_macro_f1_mean": 0.8528,
+      "cv_macro_f1_std": 0.0686,
+      "oof_accuracy": 0.875,
+      "oof_macro_f1": 0.8579,
+      "per_class": {
+        "1": {
+          "domain": "Sistem Cerdas, SPK, & Data Mining Terapan",
+          "precision": 0.8468,
+          "recall": 0.9691,
+          "f1": 0.9038,
+          "support": 97
+        },
+        "2": {
+          "domain": "Keamanan Informasi, Kriptografi, & Jaringan Mobile",
+          "precision": 0.9167,
+          "recall": 0.7857,
+          "f1": 0.8462,
+          "support": 14
+        },
+        "3": {
+          "domain": "Pemrosesan Bahasa Alami (NLP) & Text Mining",
+          "precision": 0.907,
+          "recall": 0.8478,
+          "f1": 0.8764,
+          "support": 46
+        },
+        "4": {
+          "domain": "Computer Vision, Grafika Citra, & Sistem Informasi",
+          "precision": 0.9118,
+          "recall": 0.7209,
+          "f1": 0.8052,
+          "support": 43
+        }
+      }
+    },
+    "B_teks_bersih": {
+      "cv_accuracy_mean": 0.88,
+      "cv_accuracy_std": 0.0485,
+      "cv_macro_f1_mean": 0.857,
+      "cv_macro_f1_std": 0.0684,
+      "oof_accuracy": 0.88,
+      "oof_macro_f1": 0.8626,
+      "per_class": {
+        "1": {
+          "domain": "Sistem Cerdas, SPK, & Data Mining Terapan",
+          "precision": 0.8692,
+          "recall": 0.9588,
+          "f1": 0.9118,
+          "support": 97
+        },
+        "2": {
+          "domain": "Keamanan Informasi, Kriptografi, & Jaringan Mobile",
+          "precision": 0.9167,
+          "recall": 0.7857,
+          "f1": 0.8462,
+          "support": 14
+        },
+        "3": {
+          "domain": "Pemrosesan Bahasa Alami (NLP) & Text Mining",
+          "precision": 0.8667,
+          "recall": 0.8478,
+          "f1": 0.8571,
+          "support": 46
+        },
+        "4": {
+          "domain": "Computer Vision, Grafika Citra, & Sistem Informasi",
+          "precision": 0.9167,
+          "recall": 0.7674,
+          "f1": 0.8354,
+          "support": 43
+        }
+      }
+    },
+    "macro_f1_diff_b_minus_a": 0.0042
+  }
+}

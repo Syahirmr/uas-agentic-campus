@@ -1,0 +1,85 @@
+{
+  "mode": "live",
+  "total_api_calls_used": {
+    "llm": 2,
+    "embedding": 2
+  },
+  "scenarios": [
+    {
+      "scenario": "vague_or_off_topic",
+      "query": "Cara memasak rendang daging sapi empuk khas Padang",
+      "route_decision": "off_topic",
+      "report_status": "clarification_required",
+      "domain_similarity_score": 0.7852,
+      "predicted_domain": "",
+      "domain_confidence": 0.0,
+      "max_input_similarity": 0.0,
+      "cluster_saturation": null,
+      "retry_count": 0,
+      "retry_note": "",
+      "api_calls_used": {
+        "llm": 0,
+        "embedding": 0
+      },
+      "total_latency_ms": 111.42,
+      "proposal_badges": [],
+      "proposal_similarities": []
+    },
+    {
+      "scenario": "saturated_topic",
+      "query": "Sistem pendukung keputusan pemilihan produk terbaik menggunakan metode MOORA dan WASPAS serta klasifikasi Naive Bayes",
+      "route_decision": "valid",
+      "report_status": "completed",
+      "domain_similarity_score": 0.8845,
+      "predicted_domain": "Sistem Cerdas, SPK, & Data Mining Terapan",
+      "domain_confidence": 0.9368,
+      "max_input_similarity": 0.8845,
+      "cluster_saturation": "High",
+      "retry_count": 0,
+      "retry_note": "Passed self-verification on first try (0 retries).",
+      "api_calls_used": {
+        "llm": 1,
+        "embedding": 1
+      },
+      "total_latency_ms": 10068.52,
+      "proposal_badges": [
+        "Verified Novel",
+        "Verified Novel",
+        "Verified Novel"
+      ],
+      "proposal_similarities": [
+        0.8701,
+        0.8589,
+        0.8652
+      ]
+    },
+    {
+      "scenario": "novel_topic",
+      "query": "Otomatisasi audit kepatuhan privasi dokumen akademik berbasis multi-agent RAG terverifikasi dan graph retrieval pada arsip universitas",
+      "route_decision": "valid",
+      "report_status": "completed",
+      "domain_similarity_score": 0.8574,
+      "predicted_domain": "Sistem Cerdas, SPK, & Data Mining Terapan",
+      "domain_confidence": 0.3203,
+      "max_input_similarity": 0.8574,
+      "cluster_saturation": "High",
+      "retry_count": 0,
+      "retry_note": "",
+      "api_calls_used": {
+        "llm": 1,
+        "embedding": 1
+      },
+      "total_latency_ms": 5382.21,
+      "proposal_badges": [
+        "Verified Novel",
+        "Verified Novel",
+        "Verified Novel"
+      ],
+      "proposal_similarities": [
+        0.855,
+        0.8529,
+        0.8488
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/query_embed_cache.json
+artifacts/embeddings_checkpoint.npz
+artifacts/offtopic_probes_cache.npz
+artifacts/recalibration_probes_cache.npz
+AGENTS.md
+CONTEXT.md
+PLAN.md
+PRD.md
+.DS_Store

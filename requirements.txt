@@ -1,0 +1,14 @@
+# Locked Runtime: Python 3.14.0 (C:\Python314\python.exe)
+pandas==3.0.1
+numpy==2.4.2
+scikit-learn==1.8.0
+PySastrawi==1.2.1
+nltk==3.10.3
+langgraph==1.2.24
+langchain==1.5.2
+google-genai==3.6.1
+pydantic==2.13.4
+python-dotenv==1.2.2
+streamlit==1.58.0
+joblib==1.5.3
+pytest==8.4.1

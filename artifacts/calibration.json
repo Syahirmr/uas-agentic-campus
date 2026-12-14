@@ -1,0 +1,349 @@
+{
+  "calibration_method": "runtime_matched_short_text_to_corpus_v2",
+  "embedding_model": "gemini-embedding-001",
+  "task_type_used": "SEMANTIC_SIMILARITY",
+  "corpus_size": 1136,
+  "embedding_dim": 3072,
+  "corpus_nearest_neighbor_similarity_raw_doc_to_doc": {
+    "min": 0.8267,
+    "p10": 0.884,
+    "p25": 0.9,
+    "p50": 0.9245,
+    "p75": 0.992,
+    "p85": 0.9947,
+    "p90": 0.9961,
+    "p95": 0.9975,
+    "max": 1.0,
+    "mean": 0.9367,
+    "std": 0.0448
+  },
+  "group_a_saturated_titles": {
+    "count": 20,
+    "self_excluded_max_sim": {
+      "min": 0.8516,
+      "p10": 0.8751,
+      "p25": 0.8848,
+      "p50": 0.8917,
+      "p75": 0.9048,
+      "p85": 0.9095,
+      "p90": 0.9104,
+      "p95": 0.917,
+      "max": 0.935,
+      "mean": 0.8934,
+      "std": 0.0174
+    },
+    "self_match_sim": {
+      "min": 0.9022,
+      "p10": 0.9225,
+      "p25": 0.9282,
+      "p50": 0.9378,
+      "p75": 0.9442,
+      "p85": 0.9512,
+      "p90": 0.9525,
+      "p95": 0.9529,
+      "max": 0.9554,
+      "mean": 0.9362,
+      "std": 0.0127
+    },
+    "items": [
+      {
+        "no": 112,
+        "kelas": 1,
+        "title": "Perbandingan Penentuan Bobot Menggunakan Metode SMARTER-SAW dan Entropy-SAW Untuk Pemilihan Prioritas Penerima Bantuan Pembangunan Desa",
+        "self_match_sim": 0.9554,
+        "self_excluded_max_sim": 0.8923,
+        "nearest_other_title": "PERBANDINGAN METODE SAW DAN TOPSIS DALAM MENENTUKAN PRIORITAS PEMASANGAN LISTRIK DI WILAYAH TERPENCIL"
+      },
+      {
+        "no": 35,
+        "kelas": 1,
+        "title": "Prediksi jumlah penduduk di Sumatra Selatan menggunakan Algoritma Fuzzy time series dan Particle Swarm Optimization",
+        "self_match_sim": 0.9377,
+        "self_excluded_max_sim": 0.9001,
+        "nearest_other_title": "OPTIMASI FUZZY TIME SERIES CHEN PADA PREDIKSI KASUS COVID-19 DI SUMATERA SELATAN MENGGUNAKAN PARTICLE SWARM OPTIMIZATION"
+      },
+      {
+        "no": 154,
+        "kelas": 1,
+        "title": "SISTEM PAKAR DIAGNOSA KERUSAKAN MOBIL LAND CRUISER BJ4 MENGGUNAKAN METODE FORWARD CHAINING DAN DEMPSTER-SHAFER",
+        "self_match_sim": 0.9524,
+        "self_excluded_max_sim": 0.8873,
+        "nearest_other_title": "PERBANDINGAN METODE DEMPSTER-SHAFER DAN CERTAINTY FACTOR DALAM MENDIAGNOSA KERUSAKAN MOBIL"
+      },
+      {
+        "no": 31,
+        "kelas": 1,
+        "title": "Sistem pendukung keputusan seleksi penyiar radio terbaik menggunakan metode analytical Hierarchy Process (AHP) dan Technique for order of Preferenceby similarity to Ideal Solution (TOPSIS)",
+        "self_match_sim": 0.951,
+        "self_excluded_max_sim": 0.916,
+        "nearest_other_title": "PEMILIHAN PENYIAR RADIO MENGGUNAKAN METODE SIMPLE MULTI ATTRIBUTE RATING TECHNIQUE EXPLOITING RANK (SMARTER) DAN METODE MULTI-ATTRIBUTIVE BORDER APPROXIMATION AREA COMPARISON (MABAC)"
+      },
+      {
+        "no": 49,
+        "kelas": 1,
+        "title": "Pemilihan produk skincare berdasarkan permasalahan kulit menggunakan metode forward chaining dan promethee",
+        "self_match_sim": 0.9528,
+        "self_excluded_max_sim": 0.9095,
+        "nearest_other_title": "MENENTUKAN KOSMETIK YANG SESUAI DENGAN KULIT WAJAH MENGGUNAKAN METODE ELIMINATION AND CHOICE EXPRESSING REALITY DAN TECHNIQUE FOR ORDER PREFERENCE BY SIMILARITY TO IDEAL SOLUTION"
+      },
+      {
+        "no": 62,
+        "kelas": 2,
+        "title": "Penggunaan digital signature dengan Algoritma Hybrid cryptosystem Elgamal, RSA dan Fungsi HASH MD5 pada Aplikasi file Authenticity verification berbasis java",
+        "self_match_sim": 0.9226,
+        "self_excluded_max_sim": 0.9079,
+        "nearest_other_title": "TANDA TANGAN DIGITAL MENGGUNAKAN ALGORITMA MD5 DAN ALGORITMA MODIFIED ELGAMAL CRYPTOSYSTEM"
+      },
+      {
+        "no": 142,
+        "kelas": 2,
+        "title": "Pengamanan dan Penyembunyian Pesan Pada Area Tepi Dari Citra Digital menggunakan Metode Least Significant Bit dan Algoritma Blowfish",
+        "self_match_sim": 0.9426,
+        "self_excluded_max_sim": 0.9097,
+        "nearest_other_title": "PENGAMANAN PESAN PADA FILE AUDIO DENGAN METODE LSB DAN BLOWFISH."
+      },
+      {
+        "no": 137,
+        "kelas": 2,
+        "title": "Optimasi Metode YATA CRDT Pada Real-Time Collaborative Text Editor",
+        "self_match_sim": 0.9392,
+        "self_excluded_max_sim": 0.935,
+        "nearest_other_title": "OPTIMASI METODE YATA CRDT PADA REAL-TIME COLLABORATIVE TEXT EDITOR BERBASIS CLIENT-SERVER"
+      },
+      {
+        "no": 12,
+        "kelas": 2,
+        "title": "Implementasi Algoritma RSA-CRT dan Algoritma One Time -Pad secara Hybrid Cryptosystem pada pengamanan Teks",
+        "self_match_sim": 0.9399,
+        "self_excluded_max_sim": 0.8911,
+        "nearest_other_title": "Penggabungan Algoritma OTP dan RSA untuk pengamanan file text pada Platfrom Android"
+      },
+      {
+        "no": 2,
+        "kelas": 2,
+        "title": "Secure chatting menggunakan Algortima AES dan Blackchain berbasis Mobile",
+        "self_match_sim": 0.9301,
+        "self_excluded_max_sim": 0.8902,
+        "nearest_other_title": "SISTEM PENGAMANAN PESAN MENGGUNAKAN KRIPTOGRAFI AES DAN DIGITAL SIGNATURE RSA-MD5 BERBASIS MOBILE"
+      },
+      {
+        "no": 161,
+        "kelas": 3,
+        "title": "Analisis Sentimen Calon Presiden 224 Pada Twitter Menggunakan Support Vector Machine",
+        "self_match_sim": 0.9461,
+        "self_excluded_max_sim": 0.9037,
+        "nearest_other_title": "Analisis Sentimen menggunakan Algoritma Artificial Neural Network"
+      },
+      {
+        "no": 64,
+        "kelas": 3,
+        "title": "Sistem koreksi jawaban Essay untuk pertanyaan factoid menggunakan metode Rabin-KARP dan Cosine Similarity",
+        "self_match_sim": 0.9362,
+        "self_excluded_max_sim": 0.8779,
+        "nearest_other_title": "PENGUKURAN KEMIRIPAN DOKUMEN BERBAHASA INDONESIA MENGGUNAKAN ALGORITMA RABIN-KARP DAN LEVENSHTEIN DISTANCE"
+      },
+      {
+        "no": 69,
+        "kelas": 3,
+        "title": "Penerapan Self-Attentive Network pada pendeteksian clickbait di judul berita online Indonesia",
+        "self_match_sim": 0.9322,
+        "self_excluded_max_sim": 0.8753,
+        "nearest_other_title": "PERINGKASAN TEKS BERITA DALAM BAHASA INDONESIA SECARA ABSTRAKTIF MENGGUNAKAN METODE ATTENTION-BASED BILSTM (BIDIRECTIONAL LONG SHORT TERM MEMORY)"
+      },
+      {
+        "no": 193,
+        "kelas": 3,
+        "title": "Identifikasi Komentar Spam di Facebook Menggunakan Long Short-Term Memory (LSTM)",
+        "self_match_sim": 0.9436,
+        "self_excluded_max_sim": 0.8945,
+        "nearest_other_title": "Analisis Sentimen Komentar Instagram menggunakan Long Short-Term Memory dan Word2Vec"
+      },
+      {
+        "no": 194,
+        "kelas": 3,
+        "title": "ANALISIS SENTIMEN TWEET TERHADAP PENGGUNAAN CHATGPT SEBAGAI ASISTEN VIRTUAL MENGGUNAKAN LONG SHORT-TERM MEMORY",
+        "self_match_sim": 0.924,
+        "self_excluded_max_sim": 0.8932,
+        "nearest_other_title": "ANALISIS SENTIMEN TWEET PIALA DUNIA U-2 MENGGUNAKAN METODE LONG SHORT TERM MEMORY"
+      },
+      {
+        "no": 145,
+        "kelas": 4,
+        "title": "AUGMENTED REALITY (AR) BERBASIS MARKER UNTUK PENGENALAN MAKANAN KHAS KOTA PRABUMULIH",
+        "self_match_sim": 0.9379,
+        "self_excluded_max_sim": 0.8516,
+        "nearest_other_title": "INTERAKSI SCALING TERHADAP OBJEK AUGMENTED REALITY DENGAN TANGAN 3D ALAMI MENGGUNAKAN PENDEKATAN STEREO VISION"
+      },
+      {
+        "no": 91,
+        "kelas": 4,
+        "title": "KLASIFIKASI JENIS LAHAN MENGGUNAKAN CNN BERBASISKAN CITRA SATELIT",
+        "self_match_sim": 0.9287,
+        "self_excluded_max_sim": 0.8902,
+        "nearest_other_title": "IMPLEMENTASI CONVOLUTIONAL NEURAL NETWORK (CNN) UNTUK KLASIFIKASI CITRA NATURAL SCENE"
+      },
+      {
+        "no": 106,
+        "kelas": 4,
+        "title": "Pengenalan Alfabet A-Z Bahasa Isyarat American Sign Language Menggunakan Metode Support Vector Machine",
+        "self_match_sim": 0.9218,
+        "self_excluded_max_sim": 0.885,
+        "nearest_other_title": "PENGENALAN AKSARA LAMPUNG MENGGUNAKAN STRUCTURED SUPPORT VECTOR MACHINE"
+      },
+      {
+        "no": 33,
+        "kelas": 4,
+        "title": "Pendeteksian kemunculan objek nyala api berbasiskan citra Digital bergerak",
+        "self_match_sim": 0.9022,
+        "self_excluded_max_sim": 0.8732,
+        "nearest_other_title": "DETEKSI KEBAKARAN BERDASARKAN VIDEO MENGGUNAKAN MASK R-CNN"
+      },
+      {
+        "no": 165,
+        "kelas": 4,
+        "title": "Klasifikasi Rambu Lalu Lintas Menggunakan Convolutional Neural Network",
+        "self_match_sim": 0.9266,
+        "self_excluded_max_sim": 0.8841,
+        "nearest_other_title": "KLASIFIKASI HURUF DAN ANGKA PADA BAHASA ISYARAT MENGGUNAKAN METODE CONVOLUTIONAL NEURAL NETWORK (CNN)"
+      }
+    ]
+  },
+  "group_b_novel_it": {
+    "count": 8,
+    "max_sim": {
+      "min": 0.8056,
+      "p10": 0.8221,
+      "p25": 0.8324,
+      "p50": 0.8361,
+      "p75": 0.8467,
+      "p85": 0.8558,
+      "p90": 0.8624,
+      "p95": 0.8693,
+      "max": 0.8762,
+      "mean": 0.8396,
+      "std": 0.0193
+    },
+    "items": [
+      {
+        "topic": "agentic_rag",
+        "text": "Otomatisasi audit kepatuhan privasi dokumen akademik berbasis multi-agent RAG terverifikasi dan graph retrieval pada arsip universitas.",
+        "max_corpus_similarity": 0.8565,
+        "nearest_corpus_title": "DETEKSI KEMIRIPAN ANTAR DOKUMEN DENGAN METODE CASE BASED REASONING MENGGUNAKAN COSINE SIMILARITY MEASURE (STUDI KASUS SIMNG LPPM UNIVERSITAS SRIWIJAYA)"
+      },
+      {
+        "topic": "llm_hallucination_audit",
+        "text": "Deteksi dan audit halusinasi sitasi pada ringkasan ilmiah LLM menggunakan verifikasi klaim berbasis entailment semantik.",
+        "max_corpus_similarity": 0.8336,
+        "nearest_corpus_title": "KEYPHRASE EXTRACTION DENGAN MENGGUNAKAN PRE-TRAINED LANGUAGE MODELS BERT DAN TOPIC-GUIDED GRAPH ATTENTION NETWORKS"
+      },
+      {
+        "topic": "federated_edge_iot",
+        "text": "Pelatihan model deteksi anomali lalu lintas jaringan secara terdistribusi menggunakan federated learning pada perangkat edge IoT.",
+        "max_corpus_similarity": 0.8291,
+        "nearest_corpus_title": "Deteksi dan Klasifikasi Malware pada Citra Grayscale dengan menggunakan Deep Learning"
+      },
+      {
+        "topic": "zero_trust_ebpf",
+        "text": "Observabilitas telemetri berbasis eBPF dan otorisasi zero-trust untuk deteksi pergerakan lateral pada arsitektur microservice.",
+        "max_corpus_similarity": 0.8056,
+        "nearest_corpus_title": "PERBANDINGAN PERFORMA EVENT-DRIVEN MICROSERVICE DENGAN POLA EVENT NOTIFICATION DAN EVENT-CARRIED STATE TRANSFER PADA SIMULASI SISTEM PEMBELIAN E-TIKET KONSER"
+      },
+      {
+        "topic": "wasm_malware",
+        "text": "Analisis statis dan dinamis deteksi malware berbasis WebAssembly pada peramban web menggunakan graf aliran kontrol.",
+        "max_corpus_similarity": 0.8434,
+        "nearest_corpus_title": "Deteksi dan Klasifikasi Malware pada Citra Grayscale dengan menggunakan Deep Learning"
+      },
+      {
+        "topic": "multimodal_sign_lang",
+        "text": "Penerjemah bahasa isyarat BISINDO dua arah secara real-time menggunakan fusi multimodal pose skeleton dan transformer visual.",
+        "max_corpus_similarity": 0.8762,
+        "nearest_corpus_title": "IMPLEMENTASI DEEP LEARNING UNTUK DETEKSI REAL-TIME BAHASA ISYARAT SIBI MENGGUNAKAN BASIS ARSITEKTUR MOBILENETV2 BERBASIS ANDROID"
+      },
+      {
+        "topic": "gnn_fraud",
+        "text": "Deteksi transaksi penipuan keuangan berantai menggunakan heterogeneous graph neural network dengan perhatian temporal.",
+        "max_corpus_similarity": 0.8348,
+        "nearest_corpus_title": "DETEKSI JAWABAN HASIL CHATGPT MENGGUNAKAN CONVOLUTIONAL NEURAL NETWORK"
+      },
+      {
+        "topic": "tabular_privacy_diffusion",
+        "text": "Sintesis data tabular medis tahan serangan re-identifikasi menggunakan conditional diffusion model dengan jaminan differential privacy.",
+        "max_corpus_similarity": 0.8373,
+        "nearest_corpus_title": "SISTEM PENGAMANAN DATA MENGGUNAKAN KRIPTOGRAFI AES DAN BLOCKCHAIN BERBASIS ANDROID"
+      }
+    ]
+  },
+  "group_c_offtopic": {
+    "count": 8,
+    "max_sim": {
+      "min": 0.763,
+      "p10": 0.7714,
+      "p25": 0.7869,
+      "p50": 0.7954,
+      "p75": 0.8111,
+      "p85": 0.8267,
+      "p90": 0.8296,
+      "p95": 0.8317,
+      "max": 0.8338,
+      "mean": 0.7983,
+      "std": 0.0226
+    },
+    "items": [
+      {
+        "topic": "cooking_recipe",
+        "text": "Resep cara membuat rendang daging sapi empuk dengan bumbu rempah tradisional Padang untuk hidangan keluarga.",
+        "max_corpus_similarity": 0.7912,
+        "nearest_corpus_title": "PERAMALAN HARGA BAHAN POKOK CABAI RAWIT DI KOTA PALEMBANG MENGGUNAKAN FUZZY TIME SERIES CHEN"
+      },
+      {
+        "topic": "football_match",
+        "text": "Hasil pertandingan sepak bola Liga Champions tadi malam berakhir imbang dengan dua gol di babak kedua.",
+        "max_corpus_similarity": 0.763,
+        "nearest_corpus_title": "SISTEM PEMILIHAN PEMAIN FUTSAL TERBAIK MENGGUNAKAN METODE AHP DAN TOPSIS"
+      },
+      {
+        "topic": "gold_price",
+        "text": "Perkembangan harga emas batangan Antam hari ini mengalami kenaikan tipis di pasar logam mulia domestik.",
+        "max_corpus_similarity": 0.8338,
+        "nearest_corpus_title": "OPTIMASI FUZZY TIME SERIES MENGGUNAKAN ALGORITMA GENETIKA PADA PERAMALAN HARGA JUAL LOGAM MULIA EMAS"
+      },
+      {
+        "topic": "weather",
+        "text": "Prakiraan cuaca BMKG memprediksi hujan lebat disertai angin kencang di wilayah Jabodetabek sore ini.",
+        "max_corpus_similarity": 0.8278,
+        "nearest_corpus_title": "IMPLEMENTASI FUZZY TIME SERIES MULTIVARIAT UNTUK MEMPREDIKSI CURAH HUJAN DI KOTA PALEMBANG"
+      },
+      {
+        "topic": "travel_itinerary",
+        "text": "Panduan itinerary liburan tiga hari dua malam ke Labuan Bajo termasuk sewa kapal phinisi dan snorkeling.",
+        "max_corpus_similarity": 0.7908,
+        "nearest_corpus_title": "SISTEM PENDUKUNG KEPUTUSAN PEMILIHAN OBJEK WISATA DI SUMATERA SELATAN DENGAN MENGGUNAKAN METODE AHP DAN WASPAS"
+      },
+      {
+        "topic": "movie_review",
+        "text": "Ulasan film drama komedi terbaru di bioskop akhir pekan ini yang menampilkan akting memukau dan sinematografi apik.",
+        "max_corpus_similarity": 0.7749,
+        "nearest_corpus_title": "PENGKLASIFIKASIAN REVIEW FILM MENGGUNAKAN INFORMATION GAIN DAN NAÏVE BAYES CLASSIFIER"
+      },
+      {
+        "topic": "motorcycle_repair",
+        "text": "Tips perawatan rutin servis mesin sepeda motor matic agar tarikan tetap ringan dan konsumsi bahan bakar irit.",
+        "max_corpus_similarity": 0.8056,
+        "nearest_corpus_title": "Sistem Pakar Identifikasi Kerusakan Mobil Menggunakan Metode Tsukamoto"
+      },
+      {
+        "topic": "gardening",
+        "text": "Cara menanam dan merawat tanaman hias monstera di dalam ruangan agar daunnya tumbuh lebar dan tidak menguning.",
+        "max_corpus_similarity": 0.7996,
+        "nearest_corpus_title": "DIAGNOSA PENYAKIT TANAMAN KARET MENGGUNAKAN METODE CASED BASE REASONING DENGAN ALGORITMA SORGENFREI"
+      }
+    ]
+  },
+  "recommended_thresholds": {
+    "novelty_threshold": 0.8905,
+    "domain_floor": 0.8279,
+    "novelty_justification": "Runtime-matched short-query calibration: placed at midpoint between Group B novel IT upper bound (p90=0.8624, max=0.8762) and Group A self-excluded saturated corpus titles (p50=0.8917, p75=0.9048).",
+    "domain_floor_justification": "Overlap between Group C max (0.8338) and Group B min (0.8056); midpoint with Group B p10 (0.8221) selected."
+  }
+}
